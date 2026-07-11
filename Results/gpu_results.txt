@@ -1,0 +1,1162 @@
+GPU Benchmark Results
+=====================
+
+forloop.jl benchmarks:
+forloop.jl - Matrix size: 1024x1024, Tile size: 64
+Matrix size: 1024 x 1024
+Tile size: 64
+
+Running 10 benchmark runs:
+Run  1:    0.0074359990 s
+Run  2:    0.0072789160 s
+Run  3:    0.0071353670 s
+Run  4:    0.0072466580 s
+Run  5:    0.0072422870 s
+Run  6:    0.0072489590 s
+Run  7:    0.0071241060 s
+Run  8:    0.0072513390 s
+Run  9:    0.0071227800 s
+Run 10:    0.0071339560 s
+
+Summary:
+Average Time (s): 0.0072220367
+Average GFLOPS  : 297.352
+
+forloop.jl - Matrix size: 1024x1024, Tile size: 128
+Matrix size: 1024 x 1024
+Tile size: 128
+
+Running 10 benchmark runs:
+Run  1:    0.0076390140 s
+Run  2:    0.0073383250 s
+Run  3:    0.0071367450 s
+Run  4:    0.0072433780 s
+Run  5:    0.0072469410 s
+Run  6:    0.0071161940 s
+Run  7:    0.0072484040 s
+Run  8:    0.0072501860 s
+Run  9:    0.0072543040 s
+Run 10:    0.0071305400 s
+
+Summary:
+Average Time (s): 0.0072604031
+Average GFLOPS  : 295.78
+
+forloop.jl - Matrix size: 1024x1024, Tile size: 256
+Matrix size: 1024 x 1024
+Tile size: 256
+
+Running 10 benchmark runs:
+Run  1:    0.0074470310 s
+Run  2:    0.0074175180 s
+Run  3:    0.0071322290 s
+Run  4:    0.0072460810 s
+Run  5:    0.0071162490 s
+Run  6:    0.0072487700 s
+Run  7:    0.0071215620 s
+Run  8:    0.0071307060 s
+Run  9:    0.0071227410 s
+Run 10:    0.0072560480 s
+
+Summary:
+Average Time (s): 0.0072238935
+Average GFLOPS  : 297.275
+
+forloop.jl - Matrix size: 1024x1024, Tile size: 512
+Matrix size: 1024 x 1024
+Tile size: 512
+
+Running 10 benchmark runs:
+Run  1:    0.0075311300 s
+Run  2:    0.0074711670 s
+Run  3:    0.0072620740 s
+Run  4:    0.0071165280 s
+Run  5:    0.0072422250 s
+Run  6:    0.0071301260 s
+Run  7:    0.0071222520 s
+Run  8:    0.0071238200 s
+Run  9:    0.0072562580 s
+Run 10:    0.0071393000 s
+
+Summary:
+Average Time (s): 0.0072394880
+Average GFLOPS  : 296.635
+
+forloop.jl - Matrix size: 2048x2048, Tile size: 64
+Matrix size: 2048 x 2048
+Tile size: 64
+
+Running 10 benchmark runs:
+Run  1:    0.0560341560 s
+Run  2:    0.0404449070 s
+Run  3:    0.0403010270 s
+Run  4:    0.0404844730 s
+Run  5:    0.0403198790 s
+Run  6:    0.0341317030 s
+Run  7:    0.0307630370 s
+Run  8:    0.0308216000 s
+Run  9:    0.0309456310 s
+Run 10:    0.0308995370 s
+
+Summary:
+Average Time (s): 0.0375145950
+Average GFLOPS  : 457.952
+
+forloop.jl - Matrix size: 2048x2048, Tile size: 128
+Matrix size: 2048 x 2048
+Tile size: 128
+
+Running 10 benchmark runs:
+Run  1:    0.0560406270 s
+Run  2:    0.0404303610 s
+Run  3:    0.0404310370 s
+Run  4:    0.0405362070 s
+Run  5:    0.0405587190 s
+Run  6:    0.0347263000 s
+Run  7:    0.0309189900 s
+Run  8:    0.0308965860 s
+Run  9:    0.0310068520 s
+Run 10:    0.0310327530 s
+
+Summary:
+Average Time (s): 0.0376578432
+Average GFLOPS  : 456.21
+
+forloop.jl - Matrix size: 2048x2048, Tile size: 256
+Matrix size: 2048 x 2048
+Tile size: 256
+
+Running 10 benchmark runs:
+Run  1:    0.0560879400 s
+Run  2:    0.0404099290 s
+Run  3:    0.0403659300 s
+Run  4:    0.0405839510 s
+Run  5:    0.0403859830 s
+Run  6:    0.0402512600 s
+Run  7:    0.0308058140 s
+Run  8:    0.0308459080 s
+Run  9:    0.0308466890 s
+Run 10:    0.0310578930 s
+
+Summary:
+Average Time (s): 0.0381641297
+Average GFLOPS  : 450.157
+
+forloop.jl - Matrix size: 2048x2048, Tile size: 512
+Matrix size: 2048 x 2048
+Tile size: 512
+
+Running 10 benchmark runs:
+Run  1:    0.0560318580 s
+Run  2:    0.0359175630 s
+Run  3:    0.0361349670 s
+Run  4:    0.0361106020 s
+Run  5:    0.0360665160 s
+Run  6:    0.0323661770 s
+Run  7:    0.0309707270 s
+Run  8:    0.0309851960 s
+Run  9:    0.0309130410 s
+Run 10:    0.0309310120 s
+
+Summary:
+Average Time (s): 0.0356427659
+Average GFLOPS  : 482.002
+
+forloop.jl - Matrix size: 3072x3072, Tile size: 64
+Matrix size: 3072 x 3072
+Tile size: 64
+
+Running 10 benchmark runs:
+Run  1:    0.1050290670 s
+Run  2:    0.1054860480 s
+Run  3:    0.1053644030 s
+Run  4:    0.1052651870 s
+Run  5:    0.1050075660 s
+Run  6:    0.1052933120 s
+Run  7:    0.1054073030 s
+Run  8:    0.1053003890 s
+Run  9:    0.1052348080 s
+Run 10:    0.1054343420 s
+
+Summary:
+Average Time (s): 0.1052822425
+Average GFLOPS  : 550.73
+
+forloop.jl - Matrix size: 3072x3072, Tile size: 128
+Matrix size: 3072 x 3072
+Tile size: 128
+
+Running 10 benchmark runs:
+Run  1:    0.1080666530 s
+Run  2:    0.1051515150 s
+Run  3:    0.1049904510 s
+Run  4:    0.1047906660 s
+Run  5:    0.1050137320 s
+Run  6:    0.1051314380 s
+Run  7:    0.1052772070 s
+Run  8:    0.1051983850 s
+Run  9:    0.1053127680 s
+Run 10:    0.1052428140 s
+
+Summary:
+Average Time (s): 0.1054175629
+Average GFLOPS  : 550.023
+
+forloop.jl - Matrix size: 3072x3072, Tile size: 256
+Matrix size: 3072 x 3072
+Tile size: 256
+
+Running 10 benchmark runs:
+Run  1:    0.1329430800 s
+Run  2:    0.1054241580 s
+Run  3:    0.1051302850 s
+Run  4:    0.1053356380 s
+Run  5:    0.1053032730 s
+Run  6:    0.1046971470 s
+Run  7:    0.1053431030 s
+Run  8:    0.1052491290 s
+Run  9:    0.1052009730 s
+Run 10:    0.1053299360 s
+
+Summary:
+Average Time (s): 0.1079956722
+Average GFLOPS  : 536.892
+
+forloop.jl - Matrix size: 3072x3072, Tile size: 512
+Matrix size: 3072 x 3072
+Tile size: 512
+
+Running 10 benchmark runs:
+Run  1:    0.1046053250 s
+Run  2:    0.1052296550 s
+Run  3:    0.1051029400 s
+Run  4:    0.1050026190 s
+Run  5:    0.1050934320 s
+Run  6:    0.1047441460 s
+Run  7:    0.1052347760 s
+Run  8:    0.1053195200 s
+Run  9:    0.1053108970 s
+Run 10:    0.1050433040 s
+
+Summary:
+Average Time (s): 0.1050686614
+Average GFLOPS  : 551.849
+
+forloop.jl - Matrix size: 4096x4096, Tile size: 64
+Matrix size: 4096 x 4096
+Tile size: 64
+
+Running 10 benchmark runs:
+Run  1:    0.2453801360 s
+Run  2:    0.2452630920 s
+Run  3:    0.2451462860 s
+Run  4:    0.2452250740 s
+Run  5:    0.2453097480 s
+Run  6:    0.2453138460 s
+Run  7:    0.2453584070 s
+Run  8:    0.2454765850 s
+Run  9:    0.2453199230 s
+Run 10:    0.2454265280 s
+
+Summary:
+Average Time (s): 0.2453219625
+Average GFLOPS  : 560.239
+
+forloop.jl - Matrix size: 4096x4096, Tile size: 128
+Matrix size: 4096 x 4096
+Tile size: 128
+
+Running 10 benchmark runs:
+Run  1:    0.2452254220 s
+Run  2:    0.2451157100 s
+Run  3:    0.2447672090 s
+Run  4:    0.2452335240 s
+Run  5:    0.2452802390 s
+Run  6:    0.2452174850 s
+Run  7:    0.2451817150 s
+Run  8:    0.2453413600 s
+Run  9:    0.2453181220 s
+Run 10:    0.2452999080 s
+
+Summary:
+Average Time (s): 0.2451980694
+Average GFLOPS  : 560.522
+
+forloop.jl - Matrix size: 4096x4096, Tile size: 256
+Matrix size: 4096 x 4096
+Tile size: 256
+
+Running 10 benchmark runs:
+Run  1:    0.2453624220 s
+Run  2:    0.2451696430 s
+Run  3:    0.2446819180 s
+Run  4:    0.2451581260 s
+Run  5:    0.2451243830 s
+Run  6:    0.2453334020 s
+Run  7:    0.2452946890 s
+Run  8:    0.2454107830 s
+Run  9:    0.2454541470 s
+Run 10:    0.2452932490 s
+
+Summary:
+Average Time (s): 0.2452282762
+Average GFLOPS  : 560.453
+
+forloop.jl - Matrix size: 4096x4096, Tile size: 512
+Matrix size: 4096 x 4096
+Tile size: 512
+
+Running 10 benchmark runs:
+Run  1:    0.2451658750 s
+Run  2:    0.2451757410 s
+Run  3:    0.2449895280 s
+Run  4:    0.2452080180 s
+Run  5:    0.2452770000 s
+Run  6:    0.2452203840 s
+Run  7:    0.2451710690 s
+Run  8:    0.2454029260 s
+Run  9:    0.2455513180 s
+Run 10:    0.2452717470 s
+
+Summary:
+Average Time (s): 0.2452433606
+Average GFLOPS  : 560.419
+
+builtin.jl benchmarks:
+builtin.jl - Matrix size: 1024x1024, Tile size: 64
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0277808480 s
+Run  2:    0.0008334350 s
+Run  3:    0.0003996270 s
+Run  4:    0.0003756880 s
+Run  5:    0.0007323790 s
+Run  6:    0.0003793490 s
+Run  7:    0.0003628730 s
+Run  8:    0.0003579690 s
+Run  9:    0.0003607390 s
+Run 10:    0.0003601110 s
+
+Summary:
+Average Time (s): 0.0031943018
+Average GFLOPS  : 672.286
+
+builtin.jl - Matrix size: 1024x1024, Tile size: 128
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0481932680 s
+Run  2:    0.0008065660 s
+Run  3:    0.0004091090 s
+Run  4:    0.0003708110 s
+Run  5:    0.0007109330 s
+Run  6:    0.0003699900 s
+Run  7:    0.0003611960 s
+Run  8:    0.0003633620 s
+Run  9:    0.0003589460 s
+Run 10:    0.0003576100 s
+
+Summary:
+Average Time (s): 0.0052301791
+Average GFLOPS  : 410.595
+
+builtin.jl - Matrix size: 1024x1024, Tile size: 256
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0273982210 s
+Run  2:    0.0008615820 s
+Run  3:    0.0004007510 s
+Run  4:    0.0003628290 s
+Run  5:    0.0006704100 s
+Run  6:    0.0003693620 s
+Run  7:    0.0003636890 s
+Run  8:    0.0003604340 s
+Run  9:    0.0003585860 s
+Run 10:    0.0003629600 s
+
+Summary:
+Average Time (s): 0.0031508824
+Average GFLOPS  : 681.55
+
+builtin.jl - Matrix size: 1024x1024, Tile size: 512
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0275005930 s
+Run  2:    0.0008090740 s
+Run  3:    0.0004099170 s
+Run  4:    0.0003736400 s
+Run  5:    0.0006775160 s
+Run  6:    0.0003610500 s
+Run  7:    0.0003555040 s
+Run  8:    0.0003561280 s
+Run  9:    0.0003576950 s
+Run 10:    0.0003561540 s
+
+Summary:
+Average Time (s): 0.0031557271
+Average GFLOPS  : 680.504
+
+builtin.jl - Matrix size: 2048x2048, Tile size: 64
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0277264590 s
+Run  2:    0.0023805630 s
+Run  3:    0.0021264100 s
+Run  4:    0.0019391920 s
+Run  5:    0.0020409560 s
+Run  6:    0.0019314870 s
+Run  7:    0.0020276160 s
+Run  8:    0.0019317430 s
+Run  9:    0.0020310510 s
+Run 10:    0.0019342760 s
+
+Summary:
+Average Time (s): 0.0046069753
+Average GFLOPS  : 3729.099
+
+builtin.jl - Matrix size: 2048x2048, Tile size: 128
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0278465970 s
+Run  2:    0.0024187250 s
+Run  3:    0.0021433090 s
+Run  4:    0.0019450370 s
+Run  5:    0.0020488960 s
+Run  6:    0.0019361420 s
+Run  7:    0.0020400950 s
+Run  8:    0.0019340020 s
+Run  9:    0.0020330830 s
+Run 10:    0.0019336310 s
+
+Summary:
+Average Time (s): 0.0046279517
+Average GFLOPS  : 3712.197
+
+builtin.jl - Matrix size: 2048x2048, Tile size: 256
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0281036670 s
+Run  2:    0.0023465660 s
+Run  3:    0.0021334420 s
+Run  4:    0.0019400830 s
+Run  5:    0.0020562550 s
+Run  6:    0.0019358050 s
+Run  7:    0.0020420240 s
+Run  8:    0.0019327350 s
+Run  9:    0.0020394410 s
+Run 10:    0.0019320500 s
+
+Summary:
+Average Time (s): 0.0046462068
+Average GFLOPS  : 3697.612
+
+builtin.jl - Matrix size: 2048x2048, Tile size: 512
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0317077890 s
+Run  2:    0.0024826400 s
+Run  3:    0.0021341730 s
+Run  4:    0.0019409320 s
+Run  5:    0.0020427860 s
+Run  6:    0.0019360940 s
+Run  7:    0.0020370270 s
+Run  8:    0.0019319510 s
+Run  9:    0.0020340410 s
+Run 10:    0.0019331870 s
+
+Summary:
+Average Time (s): 0.0050180620
+Average GFLOPS  : 3423.606
+
+builtin.jl - Matrix size: 3072x3072, Tile size: 64
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0278646400 s
+Run  2:    0.0065641020 s
+Run  3:    0.0061527770 s
+Run  4:    0.0061139800 s
+Run  5:    0.0061713240 s
+Run  6:    0.0060938420 s
+Run  7:    0.0060925940 s
+Run  8:    0.0060995290 s
+Run  9:    0.0061040530 s
+Run 10:    0.0061173150 s
+
+Summary:
+Average Time (s): 0.0083374156
+Average GFLOPS  : 6954.44
+
+builtin.jl - Matrix size: 3072x3072, Tile size: 128
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0280394490 s
+Run  2:    0.0066170460 s
+Run  3:    0.0061547340 s
+Run  4:    0.0061096260 s
+Run  5:    0.0061650330 s
+Run  6:    0.0060995900 s
+Run  7:    0.0061002950 s
+Run  8:    0.0061028940 s
+Run  9:    0.0061059240 s
+Run 10:    0.0061193070 s
+
+Summary:
+Average Time (s): 0.0083613898
+Average GFLOPS  : 6934.5
+
+builtin.jl - Matrix size: 3072x3072, Tile size: 256
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0278660430 s
+Run  2:    0.0065570950 s
+Run  3:    0.0061566000 s
+Run  4:    0.0061206510 s
+Run  5:    0.0061749790 s
+Run  6:    0.0061006160 s
+Run  7:    0.0060919780 s
+Run  8:    0.0061058040 s
+Run  9:    0.0061063520 s
+Run 10:    0.0061280770 s
+
+Summary:
+Average Time (s): 0.0083408195
+Average GFLOPS  : 6951.602
+
+builtin.jl - Matrix size: 3072x3072, Tile size: 512
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0276661140 s
+Run  2:    0.0065999180 s
+Run  3:    0.0061540850 s
+Run  4:    0.0061107340 s
+Run  5:    0.0061744470 s
+Run  6:    0.0060997240 s
+Run  7:    0.0060964930 s
+Run  8:    0.0061005290 s
+Run  9:    0.0061021570 s
+Run 10:    0.0061154040 s
+
+Summary:
+Average Time (s): 0.0083219605
+Average GFLOPS  : 6967.356
+
+builtin.jl - Matrix size: 4096x4096, Tile size: 64
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0144088430 s
+Run  2:    0.0140877690 s
+Run  3:    0.0140343300 s
+Run  4:    0.0139494640 s
+Run  5:    0.0139797910 s
+Run  6:    0.0139591300 s
+Run  7:    0.0140742350 s
+Run  8:    0.0140995670 s
+Run  9:    0.0140757690 s
+Run 10:    0.0142336500 s
+
+Summary:
+Average Time (s): 0.0140902548
+Average GFLOPS  : 9754.185
+
+builtin.jl - Matrix size: 4096x4096, Tile size: 128
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0144109130 s
+Run  2:    0.0142057090 s
+Run  3:    0.0140640130 s
+Run  4:    0.0140354210 s
+Run  5:    0.0140580700 s
+Run  6:    0.0140501930 s
+Run  7:    0.0140935270 s
+Run  8:    0.0141081340 s
+Run  9:    0.0140906210 s
+Run 10:    0.0142723540 s
+
+Summary:
+Average Time (s): 0.0141388955
+Average GFLOPS  : 9720.629
+
+builtin.jl - Matrix size: 4096x4096, Tile size: 256
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0144732540 s
+Run  2:    0.0142063630 s
+Run  3:    0.0140328070 s
+Run  4:    0.0140688320 s
+Run  5:    0.0140644630 s
+Run  6:    0.0140648310 s
+Run  7:    0.0140763710 s
+Run  8:    0.0141205860 s
+Run  9:    0.0140536090 s
+Run 10:    0.0142021450 s
+
+Summary:
+Average Time (s): 0.0141363261
+Average GFLOPS  : 9722.396
+
+builtin.jl - Matrix size: 4096x4096, Tile size: 512
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0144449710 s
+Run  2:    0.0142052790 s
+Run  3:    0.0139329710 s
+Run  4:    0.0140282880 s
+Run  5:    0.0140738430 s
+Run  6:    0.0140413100 s
+Run  7:    0.0140604730 s
+Run  8:    0.0141195770 s
+Run  9:    0.0134547350 s
+Run 10:    0.0104124530 s
+
+Summary:
+Average Time (s): 0.0136773900
+Average GFLOPS  : 10048.624
+
+library.jl benchmarks:
+library.jl - Matrix size: 1024x1024, Tile size: 64
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0007100100 s
+Run  2:    0.0005894240 s
+Run  3:    0.0003528160 s
+Run  4:    0.0003297950 s
+Run  5:    0.0003251260 s
+Run  6:    0.0003236860 s
+Run  7:    0.0003270410 s
+Run  8:    0.0003245870 s
+Run  9:    0.0003246510 s
+Run 10:    0.0003247910 s
+
+Summary:
+Average Time (s): 0.0003931927
+Average GFLOPS  : 5461.657
+
+library.jl - Matrix size: 1024x1024, Tile size: 96
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0006437900 s
+Run  2:    0.0005533940 s
+Run  3:    0.0003258130 s
+Run  4:    0.0003072030 s
+Run  5:    0.0003037480 s
+Run  6:    0.0003053250 s
+Run  7:    0.0003043540 s
+Run  8:    0.0003057400 s
+Run  9:    0.0003024240 s
+Run 10:    0.0002986080 s
+
+Summary:
+Average Time (s): 0.0003650399
+Average GFLOPS  : 5882.874
+
+library.jl - Matrix size: 1024x1024, Tile size: 128
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0006393980 s
+Run  2:    0.0005819110 s
+Run  3:    0.0003229840 s
+Run  4:    0.0003046520 s
+Run  5:    0.0003014410 s
+Run  6:    0.0003057910 s
+Run  7:    0.0002986120 s
+Run  8:    0.0003085360 s
+Run  9:    0.0003098510 s
+Run 10:    0.0003054730 s
+
+Summary:
+Average Time (s): 0.0003678649
+Average GFLOPS  : 5837.697
+
+library.jl - Matrix size: 1024x1024, Tile size: 192
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0007874070 s
+Run  2:    0.0005571300 s
+Run  3:    0.0003485070 s
+Run  4:    0.0003290780 s
+Run  5:    0.0003283710 s
+Run  6:    0.0003326580 s
+Run  7:    0.0003306220 s
+Run  8:    0.0003280180 s
+Run  9:    0.0003311690 s
+Run 10:    0.0003276160 s
+
+Summary:
+Average Time (s): 0.0004000576
+Average GFLOPS  : 5367.936
+
+library.jl - Matrix size: 1024x1024, Tile size: 256
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0007110430 s
+Run  2:    0.0005186870 s
+Run  3:    0.0003600230 s
+Run  4:    0.0003290940 s
+Run  5:    0.0003254430 s
+Run  6:    0.0003269640 s
+Run  7:    0.0003241460 s
+Run  8:    0.0003249340 s
+Run  9:    0.0003283330 s
+Run 10:    0.0003259190 s
+
+Summary:
+Average Time (s): 0.0003874586
+Average GFLOPS  : 5542.485
+
+library.jl - Matrix size: 1024x1024, Tile size: 384
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0006898390 s
+Run  2:    0.0006250320 s
+Run  3:    0.0003532700 s
+Run  4:    0.0003323830 s
+Run  5:    0.0003298190 s
+Run  6:    0.0003295090 s
+Run  7:    0.0003275560 s
+Run  8:    0.0003314090 s
+Run  9:    0.0003278490 s
+Run 10:    0.0003246640 s
+
+Summary:
+Average Time (s): 0.0003971330
+Average GFLOPS  : 5407.467
+
+library.jl - Matrix size: 1024x1024, Tile size: 512
+Matrix size: 1024 x 1024
+
+Running 10 benchmark runs:
+Run  1:    0.0007008760 s
+Run  2:    0.0005829140 s
+Run  3:    0.0003501040 s
+Run  4:    0.0003406700 s
+Run  5:    0.0003281680 s
+Run  6:    0.0003250890 s
+Run  7:    0.0003296380 s
+Run  8:    0.0003245780 s
+Run  9:    0.0003296680 s
+Run 10:    0.0003293450 s
+
+Summary:
+Average Time (s): 0.0003941050
+Average GFLOPS  : 5449.014
+
+library.jl - Matrix size: 2048x2048, Tile size: 64
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0022330600 s
+Run  2:    0.0021511110 s
+Run  3:    0.0018874450 s
+Run  4:    0.0018647610 s
+Run  5:    0.0018719960 s
+Run  6:    0.0018678250 s
+Run  7:    0.0018644930 s
+Run  8:    0.0018630330 s
+Run  9:    0.0018637760 s
+Run 10:    0.0018623520 s
+
+Summary:
+Average Time (s): 0.0019329852
+Average GFLOPS  : 8887.74
+
+library.jl - Matrix size: 2048x2048, Tile size: 96
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0020884780 s
+Run  2:    0.0020281320 s
+Run  3:    0.0017927820 s
+Run  4:    0.0017733750 s
+Run  5:    0.0017707440 s
+Run  6:    0.0017721680 s
+Run  7:    0.0017716300 s
+Run  8:    0.0017708340 s
+Run  9:    0.0017690300 s
+Run 10:    0.0017699930 s
+
+Summary:
+Average Time (s): 0.0018307166
+Average GFLOPS  : 9384.232
+
+library.jl - Matrix size: 2048x2048, Tile size: 128
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0021431300 s
+Run  2:    0.0020992920 s
+Run  3:    0.0018866070 s
+Run  4:    0.0018647290 s
+Run  5:    0.0018665640 s
+Run  6:    0.0018655840 s
+Run  7:    0.0018634810 s
+Run  8:    0.0018632970 s
+Run  9:    0.0018657470 s
+Run 10:    0.0018647350 s
+
+Summary:
+Average Time (s): 0.0019183166
+Average GFLOPS  : 8955.701
+
+library.jl - Matrix size: 2048x2048, Tile size: 192
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0021623440 s
+Run  2:    0.0021347090 s
+Run  3:    0.0018872930 s
+Run  4:    0.0018657400 s
+Run  5:    0.0018652340 s
+Run  6:    0.0018669730 s
+Run  7:    0.0018651000 s
+Run  8:    0.0018647900 s
+Run  9:    0.0018638010 s
+Run 10:    0.0018696390 s
+
+Summary:
+Average Time (s): 0.0019245623
+Average GFLOPS  : 8926.637
+
+library.jl - Matrix size: 2048x2048, Tile size: 256
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0021821850 s
+Run  2:    0.0021219050 s
+Run  3:    0.0018871600 s
+Run  4:    0.0018656860 s
+Run  5:    0.0018624830 s
+Run  6:    0.0018651900 s
+Run  7:    0.0018722600 s
+Run  8:    0.0018687490 s
+Run  9:    0.0018635680 s
+Run 10:    0.0018691790 s
+
+Summary:
+Average Time (s): 0.0019258365
+Average GFLOPS  : 8920.731
+
+library.jl - Matrix size: 2048x2048, Tile size: 384
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0020895590 s
+Run  2:    0.0021066860 s
+Run  3:    0.0018873240 s
+Run  4:    0.0018656920 s
+Run  5:    0.0018628410 s
+Run  6:    0.0018653250 s
+Run  7:    0.0018645160 s
+Run  8:    0.0018635990 s
+Run  9:    0.0018621120 s
+Run 10:    0.0018621340 s
+
+Summary:
+Average Time (s): 0.0019129788
+Average GFLOPS  : 8980.69
+
+library.jl - Matrix size: 2048x2048, Tile size: 512
+Matrix size: 2048 x 2048
+
+Running 10 benchmark runs:
+Run  1:    0.0021786910 s
+Run  2:    0.0020988140 s
+Run  3:    0.0018867370 s
+Run  4:    0.0018654340 s
+Run  5:    0.0018660780 s
+Run  6:    0.0018661630 s
+Run  7:    0.0018663250 s
+Run  8:    0.0018688030 s
+Run  9:    0.0018644360 s
+Run 10:    0.0018659880 s
+
+Summary:
+Average Time (s): 0.0019227469
+Average GFLOPS  : 8935.065
+
+library.jl - Matrix size: 3072x3072, Tile size: 64
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0062289990 s
+Run  2:    0.0061134110 s
+Run  3:    0.0059000540 s
+Run  4:    0.0058755440 s
+Run  5:    0.0058731310 s
+Run  6:    0.0058755280 s
+Run  7:    0.0058754360 s
+Run  8:    0.0058774850 s
+Run  9:    0.0058806910 s
+Run 10:    0.0058860580 s
+
+Summary:
+Average Time (s): 0.0059386337
+Average GFLOPS  : 9763.535
+
+library.jl - Matrix size: 3072x3072, Tile size: 96
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0062322820 s
+Run  2:    0.0061170930 s
+Run  3:    0.0058964270 s
+Run  4:    0.0058750550 s
+Run  5:    0.0058756530 s
+Run  6:    0.0058788130 s
+Run  7:    0.0058762500 s
+Run  8:    0.0058797370 s
+Run  9:    0.0058804460 s
+Run 10:    0.0058882770 s
+
+Summary:
+Average Time (s): 0.0059400033
+Average GFLOPS  : 9761.284
+
+library.jl - Matrix size: 3072x3072, Tile size: 128
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0061401470 s
+Run  2:    0.0061279610 s
+Run  3:    0.0058968070 s
+Run  4:    0.0058731270 s
+Run  5:    0.0058772800 s
+Run  6:    0.0058735090 s
+Run  7:    0.0058750540 s
+Run  8:    0.0058761480 s
+Run  9:    0.0058799450 s
+Run 10:    0.0058834250 s
+
+Summary:
+Average Time (s): 0.0059303403
+Average GFLOPS  : 9777.189
+
+library.jl - Matrix size: 3072x3072, Tile size: 192
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0061622200 s
+Run  2:    0.0061092840 s
+Run  3:    0.0058949960 s
+Run  4:    0.0058741610 s
+Run  5:    0.0058819920 s
+Run  6:    0.0058722310 s
+Run  7:    0.0058773130 s
+Run  8:    0.0058775950 s
+Run  9:    0.0058800420 s
+Run 10:    0.0058832220 s
+
+Summary:
+Average Time (s): 0.0059313056
+Average GFLOPS  : 9775.598
+
+library.jl - Matrix size: 3072x3072, Tile size: 256
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0061565910 s
+Run  2:    0.0061123700 s
+Run  3:    0.0058986140 s
+Run  4:    0.0058745390 s
+Run  5:    0.0058745220 s
+Run  6:    0.0058739370 s
+Run  7:    0.0058804570 s
+Run  8:    0.0058773920 s
+Run  9:    0.0058807930 s
+Run 10:    0.0058868570 s
+
+Summary:
+Average Time (s): 0.0059316072
+Average GFLOPS  : 9775.101
+
+library.jl - Matrix size: 3072x3072, Tile size: 384
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0061789790 s
+Run  2:    0.0061092310 s
+Run  3:    0.0058943610 s
+Run  4:    0.0058791500 s
+Run  5:    0.0058736240 s
+Run  6:    0.0058733800 s
+Run  7:    0.0058748540 s
+Run  8:    0.0058777760 s
+Run  9:    0.0058792210 s
+Run 10:    0.0058834320 s
+
+Summary:
+Average Time (s): 0.0059324008
+Average GFLOPS  : 9773.793
+
+library.jl - Matrix size: 3072x3072, Tile size: 512
+Matrix size: 3072 x 3072
+
+Running 10 benchmark runs:
+Run  1:    0.0058429090 s
+Run  2:    0.0058015420 s
+Run  3:    0.0055792430 s
+Run  4:    0.0055619570 s
+Run  5:    0.0055689290 s
+Run  6:    0.0055616810 s
+Run  7:    0.0055595970 s
+Run  8:    0.0055583360 s
+Run  9:    0.0055631840 s
+Run 10:    0.0055627020 s
+
+Summary:
+Average Time (s): 0.0056160080
+Average GFLOPS  : 10324.426
+
+library.jl - Matrix size: 4096x4096, Tile size: 64
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0137993830 s
+Run  2:    0.0137137020 s
+Run  3:    0.0136451880 s
+Run  4:    0.0136351840 s
+Run  5:    0.0134845480 s
+Run  6:    0.0136510040 s
+Run  7:    0.0135688000 s
+Run  8:    0.0136820450 s
+Run  9:    0.0136856430 s
+Run 10:    0.0137963020 s
+
+Summary:
+Average Time (s): 0.0136661799
+Average GFLOPS  : 10056.867
+
+library.jl - Matrix size: 4096x4096, Tile size: 96
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0130841690 s
+Run  2:    0.0129497610 s
+Run  3:    0.0129009480 s
+Run  4:    0.0129037390 s
+Run  5:    0.0129202300 s
+Run  6:    0.0128347330 s
+Run  7:    0.0128448400 s
+Run  8:    0.0129491690 s
+Run  9:    0.0129658560 s
+Run 10:    0.0129846530 s
+
+Summary:
+Average Time (s): 0.0129338098
+Average GFLOPS  : 10626.332
+
+library.jl - Matrix size: 4096x4096, Tile size: 128
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0130021570 s
+Run  2:    0.0129645190 s
+Run  3:    0.0129430960 s
+Run  4:    0.0129079660 s
+Run  5:    0.0128246030 s
+Run  6:    0.0129415700 s
+Run  7:    0.0129275040 s
+Run  8:    0.0128474170 s
+Run  9:    0.0129666220 s
+Run 10:    0.0129749860 s
+
+Summary:
+Average Time (s): 0.0129300440
+Average GFLOPS  : 10629.427
+
+library.jl - Matrix size: 4096x4096, Tile size: 192
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0137302170 s
+Run  2:    0.0136868970 s
+Run  3:    0.0136328130 s
+Run  4:    0.0136349240 s
+Run  5:    0.0136732930 s
+Run  6:    0.0135844160 s
+Run  7:    0.0136646170 s
+Run  8:    0.0135521220 s
+Run  9:    0.0137443060 s
+Run 10:    0.0137052710 s
+
+Summary:
+Average Time (s): 0.0136608876
+Average GFLOPS  : 10060.763
+
+library.jl - Matrix size: 4096x4096, Tile size: 256
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0129862910 s
+Run  2:    0.0129633120 s
+Run  3:    0.0129008830 s
+Run  4:    0.0129072360 s
+Run  5:    0.0128459100 s
+Run  6:    0.0128423050 s
+Run  7:    0.0128452230 s
+Run  8:    0.0129395280 s
+Run  9:    0.0129632250 s
+Run 10:    0.0130417590 s
+
+Summary:
+Average Time (s): 0.0129235672
+Average GFLOPS  : 10634.754
+
+library.jl - Matrix size: 4096x4096, Tile size: 384
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0137288040 s
+Run  2:    0.0137045490 s
+Run  3:    0.0136232610 s
+Run  4:    0.0136586190 s
+Run  5:    0.0136549440 s
+Run  6:    0.0135720550 s
+Run  7:    0.0136645690 s
+Run  8:    0.0136742390 s
+Run  9:    0.0125973750 s
+Run 10:    0.0095667380 s
+
+Summary:
+Average Time (s): 0.0131445153
+Average GFLOPS  : 10455.993
+
+library.jl - Matrix size: 4096x4096, Tile size: 512
+Matrix size: 4096 x 4096
+
+Running 10 benchmark runs:
+Run  1:    0.0138116250 s
+Run  2:    0.0136771140 s
+Run  3:    0.0136349380 s
+Run  4:    0.0136347750 s
+Run  5:    0.0136423710 s
+Run  6:    0.0135728630 s
+Run  7:    0.0136581930 s
+Run  8:    0.0135761870 s
+Run  9:    0.0136893030 s
+Run 10:    0.0137134050 s
+
+Summary:
+Average Time (s): 0.0136610774
+Average GFLOPS  : 10060.623
+

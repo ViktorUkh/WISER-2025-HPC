@@ -1,0 +1,7 @@
+# macOS metadata
+.DS_Store
+
+# Julia environment and generated files
+.julia/
+Manifest.toml
+*.log

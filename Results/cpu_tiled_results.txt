@@ -1,0 +1,1659 @@
+Benchmarking started at Mon Aug  4 02:40:48 PM +03 2025
+==== Running benchmarks in folder: 1 thread ====
+-- Running builtin.jl in folder 1 thread --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=1 for builtin.jl
+BLAS threads: 1
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.070481723000000
+  2 |          0.070431261000000
+  3 |          0.070320757000000
+  4 |          0.070275236000000
+  5 |          0.070325461000000
+  6 |          0.070314797000000
+  7 |          0.070621075000000
+  8 |          0.070546121000000
+  9 |          0.070478381000000
+ 10 |          0.070633480000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.070442829200000 seconds
+Average GFLOPS (Built-in Tiled): 28.392
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=1 for builtin.jl
+BLAS threads: 1
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.051706119000000
+  2 |          0.049140991000000
+  3 |          0.049029093000000
+  4 |          0.049069382000000
+  5 |          0.049258639000000
+  6 |          0.049081227000000
+  7 |          0.049094271000000
+  8 |          0.049234452000000
+  9 |          0.049234281000000
+ 10 |          0.049110977000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.049395943200000 seconds
+Average GFLOPS (Built-in Tiled): 40.489
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=1 for builtin.jl
+BLAS threads: 1
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.044916056000000
+  2 |          0.045060931000000
+
+--------------------------------------
+-- Running forloop.jl in folder 1 thread --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=1 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      0.743724192000000
+  2 |      0.743605672000000
+  3 |      0.743391530000000
+  4 |      0.741063665000000
+  5 |      0.741418314000000
+  6 |      0.741577946000000
+  7 |      0.741084076000000
+  8 |      0.741144999000000
+  9 |      0.740934958000000
+ 10 |      0.741493704000000
+
+Average Tiled For-loop Time: 0.741943905600000 seconds
+Average Tiled For-loop GFLOPS: 2.696
+Are tiled and built-in results approximately equal? true
+Number of Threads: 1
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=1 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      0.892330471000000
+  2 |      0.889994622000000
+  3 |      0.890312869000000
+  4 |      0.888117185000000
+  5 |      0.887968211000000
+  6 |      0.888225583000000
+  7 |      0.888816001000000
+  8 |      0.887470685000000
+  9 |      0.888348037000000
+ 10 |      0.889277075000000
+
+Average Tiled For-loop Time: 0.889086073900000 seconds
+Average Tiled For-loop GFLOPS: 2.250
+Are tiled and built-in results approximately equal? true
+Number of Threads: 1
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=1 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      1.013133750000000
+  2 |      1.012366358000000
+  3 |      1.010411172000000
+  4 |      1.012422105000000
+  5 |      1.009634525000000
+  6 |      1.010072566000000
+  7 |      1.010453257000000
+  8 |      1.009381137000000
+  9 |      1.010820365000000
+ 10 |      1.009653625000000
+
+Average Tiled For-loop Time: 1.010834886000000 seconds
+Average Tiled For-loop GFLOPS: 1.979
+Are tiled and built-in results approximately equal? true
+Number of Threads: 1
+
+--------------------------------------
+-- Running library.jl in folder 1 thread --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=1 for library.jl
+BLAS threads: 1
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS.gemm! Time (s)
+-------------------------------
+  1 |          0.032711114000000
+  2 |          0.032740710000000
+  3 |          0.032768514000000
+  4 |          0.032598083000000
+  5 |          0.032498240000000
+  6 |          0.032595882000000
+  7 |          0.032650911000000
+  8 |          0.032524035000000
+  9 |          0.032554645000000
+ 10 |          0.032404012000000
+
+Average Tiled BLAS.gemm! Time: 0.032604614600000 seconds
+Average GFLOPS (Tiled gemm!): 61.341
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=1 for library.jl
+BLAS threads: 1
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS.gemm! Time (s)
+-------------------------------
+  1 |          0.031540523000000
+  2 |          0.031672280000000
+  3 |          0.031523141000000
+  4 |          0.031539488000000
+  5 |          0.031496626000000
+  6 |          0.031428483000000
+  7 |          0.031602219000000
+  8 |          0.031565069000000
+  9 |          0.031492399000000
+ 10 |          0.031656629000000
+
+Average Tiled BLAS.gemm! Time: 0.031551685700000 seconds
+Average GFLOPS (Tiled gemm!): 63.388
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=1 for library.jl
+BLAS threads: 1
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS.gemm! Time (s)
+-------------------------------
+  1 |          0.033177199000000
+  2 |          0.033257769000000
+  3 |          0.033113552000000
+  4 |          0.033184157000000
+  5 |          0.033203114000000
+  6 |          0.033212912000000
+  7 |          0.033214780000000
+  8 |          0.033195088000000
+  9 |          0.033183668000000
+ 10 |          0.033165051000000
+
+Average Tiled BLAS.gemm! Time: 0.033190729000000 seconds
+Average GFLOPS (Tiled gemm!): 60.258
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+==== Running benchmarks in folder: 2 threads ====
+-- Running builtin.jl in folder 2 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=2 for builtin.jl
+BLAS threads: 2
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.070631204000000
+  2 |          0.070489004000000
+  3 |          0.070653219000000
+  4 |          0.070689459000000
+  5 |          0.078213484000000
+  6 |          0.077947139000000
+  7 |          0.078315032000000
+  8 |          0.078032198000000
+  9 |          0.070350521000000
+ 10 |          0.070732428000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.073605368800000 seconds
+Average GFLOPS (Built-in Tiled): 27.172
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=2 for builtin.jl
+BLAS threads: 2
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.051805376000000
+  2 |          0.049149287000000
+  3 |          0.049174559000000
+  4 |          0.049088749000000
+  5 |          0.049192630000000
+  6 |          0.049076179000000
+  7 |          0.049014931000000
+  8 |          0.049105007000000
+  9 |          0.049079981000000
+ 10 |          0.049249155000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.049393585400000 seconds
+Average GFLOPS (Built-in Tiled): 40.491
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=2 for builtin.jl
+BLAS threads: 2
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.038331050000000
+  2 |          0.038477620000000
+  3 |          0.038653421000000
+  4 |          0.038759226000000
+  5 |          0.038709105000000
+  6 |          0.038686398000000
+  7 |          0.038685828000000
+  8 |          0.038694158000000
+  9 |          0.038640053000000
+ 10 |          0.038729443000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.038636630200000 seconds
+Average GFLOPS (Built-in Tiled): 51.764
+Tile size used: 128
+
+--------------------------------------
+-- Running forloop.jl in folder 2 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=4 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      0.743602489000000
+  2 |      0.743902234000000
+  3 |      0.741187706000000
+  4 |      0.740702722000000
+  5 |      0.741424333000000
+  6 |      0.740741437000000
+  7 |      0.740859317000000
+  8 |      0.741056408000000
+  9 |      0.741260342000000
+ 10 |      0.740768541000000
+
+Average Tiled For-loop Time: 0.741550552900000 seconds
+Average Tiled For-loop GFLOPS: 2.697
+Are manual tiled for-loop and built-in results approximately equal? true
+Number of Threads: 4
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=4 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      0.890329581000000
+  2 |      0.890541204000000
+  3 |      0.890399865000000
+  4 |      0.886989919000000
+  5 |      0.887248178000000
+  6 |      0.888676106000000
+  7 |      0.889327907000000
+  8 |      1.152896297000000
+  9 |      1.130516628000000
+ 10 |      1.137797243000000
+
+Average Tiled For-loop Time: 0.964472292800000 seconds
+Average Tiled For-loop GFLOPS: 2.074
+Are manual tiled for-loop and built-in results approximately equal? true
+Number of Threads: 4
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=4 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      1.302860334000000
+  2 |      1.293291840000000
+  3 |      1.297323568000000
+  4 |      1.301491738000000
+  5 |      1.296968231000000
+  6 |      1.296373237000000
+  7 |      1.017983252000000
+  8 |      1.016938644000000
+  9 |      1.016406532000000
+ 10 |      1.016785230000000
+
+Average Tiled For-loop Time: 1.185642260600000 seconds
+Average Tiled For-loop GFLOPS: 1.687
+Are manual tiled for-loop and built-in results approximately equal? true
+Number of Threads: 4
+
+--------------------------------------
+-- Running library.jl in folder 2 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=2 for library.jl
+BLAS threads: 2
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.032671588000000
+  2 |          0.032772602000000
+  3 |          0.032565055000000
+  4 |          0.032707942000000
+  5 |          0.032524927000000
+  6 |          0.032765346000000
+  7 |          0.032287734000000
+  8 |          0.032435480000000
+  9 |          0.032426784000000
+ 10 |          0.032414025000000
+
+Average Tiled BLAS.gemm! Time: 0.032557148300000 seconds
+Average GFLOPS (Tiled gemm!): 61.430
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=2 for library.jl
+BLAS threads: 2
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.031606186000000
+  2 |          0.031657045000000
+  3 |          0.031564932000000
+  4 |          0.031654852000000
+  5 |          0.031619460000000
+  6 |          0.031427611000000
+  7 |          0.031569007000000
+  8 |          0.031567679000000
+  9 |          0.031548062000000
+ 10 |          0.031515415000000
+
+Average Tiled BLAS.gemm! Time: 0.031573024900000 seconds
+Average GFLOPS (Tiled gemm!): 63.345
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=2 for library.jl
+BLAS threads: 2
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.021833106000000
+  2 |          0.021798293000000
+  3 |          0.024948640000000
+  4 |          0.025064196000000
+  5 |          0.024838079000000
+  6 |          0.025015824000000
+  7 |          0.021798108000000
+  8 |          0.021536369000000
+  9 |          0.021819294000000
+ 10 |          0.021716986000000
+
+Average Tiled BLAS.gemm! Time: 0.023036889500000 seconds
+Average GFLOPS (Tiled gemm!): 86.817
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+==== Running benchmarks in folder: 3 threads ====
+-- Running builtin.jl in folder 3 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=3 for builtin.jl
+BLAS threads: 3
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.071947892000000
+  2 |          0.072040520000000
+  3 |          0.071967006000000
+  4 |          0.073634342000000
+  5 |          0.071940615000000
+  6 |          0.072623840000000
+  7 |          0.073321208000000
+  8 |          0.072276136000000
+  9 |          0.072092105000000
+ 10 |          0.072243112000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.072408677600000 seconds
+Average GFLOPS (Built-in Tiled): 27.621
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=3 for builtin.jl
+BLAS threads: 3
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.052710230000000
+  2 |          0.050151023000000
+  3 |          0.050179229000000
+  4 |          0.050308387000000
+  5 |          0.050162668000000
+  6 |          0.050135616000000
+  7 |          0.050093039000000
+  8 |          0.050300365000000
+  9 |          0.050232741000000
+ 10 |          0.050144876000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.050441817400000 seconds
+Average GFLOPS (Built-in Tiled): 39.650
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=3 for builtin.jl
+BLAS threads: 3
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Built-in Tiled Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |          0.042835663000000
+  2 |          0.042810078000000
+  3 |          0.042801141000000
+  4 |          0.042711262000000
+  5 |          0.043165100000000
+  6 |          0.042261795000000
+  7 |          0.042636399000000
+  8 |          0.043150543000000
+  9 |          0.042752674000000
+ 10 |          0.042730615000000
+
+Average Built-in Tiled Matrix×Matrix Time: 0.042785527000000 seconds
+Average GFLOPS (Built-in Tiled): 46.745
+Tile size used: 128
+
+--------------------------------------
+-- Running forloop.jl in folder 3 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=9 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      0.743381096000000
+  2 |      0.742762415000000
+  3 |      0.742404804000000
+  4 |      0.740625040000000
+  5 |      0.741641054000000
+  6 |      0.739582969000000
+  7 |      0.740589268000000
+  8 |      0.741239154000000
+  9 |      0.740599801000000
+ 10 |      0.740462474000000
+
+Average Tiled For-loop Time: 0.741328807500000 seconds
+Average Tiled For-loop GFLOPS: 2.698
+Are manual tiled for-loop and built-in results approximately equal? true
+Number of Threads: 9
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=9 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      0.888340018000000
+  2 |      0.887414111000000
+  3 |      0.888227566000000
+  4 |      0.887215531000000
+  5 |      0.885925495000000
+  6 |      0.887721162000000
+  7 |      0.887283171000000
+  8 |      0.885897341000000
+  9 |      0.887298276000000
+ 10 |      0.885379103000000
+
+Average Tiled For-loop Time: 0.887070177400000 seconds
+Average Tiled For-loop GFLOPS: 2.255
+Are manual tiled for-loop and built-in results approximately equal? true
+Number of Threads: 9
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=9 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 |      1.015804447000000
+  2 |      1.015448619000000
+  3 |      1.014623176000000
+  4 |      1.014491831000000
+  5 |      1.014521351000000
+  6 |      1.012282484000000
+  7 |      1.014257173000000
+  8 |      1.014610699000000
+  9 |      1.012289962000000
+ 10 |      1.012567307000000
+
+Average Tiled For-loop Time: 1.014089704900000 seconds
+Average Tiled For-loop GFLOPS: 1.972
+Are manual tiled for-loop and built-in results approximately equal? true
+Number of Threads: 9
+
+--------------------------------------
+-- Running library.jl in folder 3 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=3 for library.jl
+BLAS threads: 3
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.032558763000000
+  2 |          0.032637455000000
+  3 |          0.032679483000000
+  4 |          0.032620470000000
+  5 |          0.032630513000000
+  6 |          0.032644907000000
+  7 |          0.032503119000000
+  8 |          0.032716878000000
+  9 |          0.032590635000000
+ 10 |          0.032583001000000
+
+Average Tiled BLAS.gemm! Time: 0.032616522400000 seconds
+Average GFLOPS (Tiled gemm!): 61.319
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=3 for library.jl
+BLAS threads: 3
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.031629592000000
+  2 |          0.031646038000000
+  3 |          0.031560089000000
+  4 |          0.031584091000000
+  5 |          0.031656403000000
+  6 |          0.031705625000000
+  7 |          0.031673992000000
+  8 |          0.031488809000000
+  9 |          0.031570907000000
+ 10 |          0.031532947000000
+
+Average Tiled BLAS.gemm! Time: 0.031604849300000 seconds
+Average GFLOPS (Tiled gemm!): 63.281
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=3 for library.jl
+BLAS threads: 3
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.025908790000000
+  2 |          0.025947784000000
+  3 |          0.025973267000000
+  4 |          0.025946281000000
+  5 |          0.029672634000000
+  6 |          0.025909040000000
+  7 |          0.025928117000000
+  8 |          0.029754994000000
+  9 |          0.029697748000000
+ 10 |          0.029659591000000
+
+Average Tiled BLAS.gemm! Time: 0.027439824600000 seconds
+Average GFLOPS (Tiled gemm!): 72.887
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+==== Running benchmarks in folder: 4 threads ====
+-- Running builtin.jl in folder 4 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=4 for builtin.jl
+BLAS threads: 4
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.072355611000000
+  2 |            0.072463976000000
+  3 |            0.072269790000000
+  4 |            0.072735082000000
+  5 |            0.072524960000000
+  6 |            0.072454794000000
+  7 |            0.072777916000000
+  8 |            0.072539250000000
+  9 |            0.072634636000000
+ 10 |            0.072608870000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.072536488500000 seconds
+Average GFLOPS (Tiled Built-in): 27.572
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=4 for builtin.jl
+BLAS threads: 4
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.050262861000000
+  2 |            0.050610675000000
+  3 |            0.050668697000000
+  4 |            0.050385418000000
+  5 |            0.050796929000000
+  6 |            0.050740898000000
+  7 |            0.050753663000000
+  8 |            0.050528932000000
+  9 |            0.050874943000000
+ 10 |            0.050722164000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.050634518000000 seconds
+Average GFLOPS (Tiled Built-in): 39.499
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=4 for builtin.jl
+BLAS threads: 4
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.029745043000000
+  2 |            0.029522892000000
+  3 |            0.029726152000000
+  4 |            0.029763277000000
+  5 |            0.029792339000000
+  6 |            0.029722804000000
+  7 |            0.026056382000000
+  8 |            0.029718793000000
+  9 |            0.029764338000000
+ 10 |            0.029731516000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.029354353600000 seconds
+Average GFLOPS (Tiled Built-in): 68.133
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+-- Running forloop.jl in folder 4 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=16 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.743335043000000
+  2 | 0.742806411000000
+  3 | 0.741004774000000
+  4 | 0.741098612000000
+  5 | 0.740964221000000
+  6 | 0.740683441000000
+  7 | 0.741010927000000
+  8 | 0.740723118000000
+  9 | 0.740407390000000
+ 10 | 0.740986666000000
+
+Average Tiled For-loop Time: 0.741302060300000 seconds
+Average Tiled For-loop GFLOPS: 2.698
+Are tiled and built-in results approximately equal? true
+Number of Threads: 16
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=16 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.888113177000000
+  2 | 0.889192846000000
+  3 | 0.888570944000000
+  4 | 0.886477879000000
+  5 | 0.886421570000000
+  6 | 0.886721395000000
+  7 | 0.887577986000000
+  8 | 0.886197931000000
+  9 | 0.886829050000000
+ 10 | 0.886289778000000
+
+Average Tiled For-loop Time: 0.887239255600000 seconds
+Average Tiled For-loop GFLOPS: 2.254
+Are tiled and built-in results approximately equal? true
+Number of Threads: 16
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=16 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 1.014535249000000
+  2 | 1.014459546000000
+  3 | 1.013493892000000
+  4 | 1.014625288000000
+  5 | 1.013532292000000
+  6 | 1.013090698000000
+  7 | 1.011494995000000
+  8 | 1.014206438000000
+  9 | 1.011288581000000
+ 10 | 1.011495986000000
+
+Average Tiled For-loop Time: 1.013222296500000 seconds
+Average Tiled For-loop GFLOPS: 1.974
+Are tiled and built-in results approximately equal? true
+Number of Threads: 16
+Tile size used: 128
+
+--------------------------------------
+-- Running library.jl in folder 4 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=4 for library.jl
+BLAS threads: 4
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.032438488000000
+  2 |          0.032585455000000
+  3 |          0.032499882000000
+  4 |          0.032511448000000
+  5 |          0.032485438000000
+  6 |          0.032413390000000
+  7 |          0.032541667000000
+  8 |          0.032385792000000
+  9 |          0.032422186000000
+ 10 |          0.032543590000000
+
+Average Tiled BLAS gemm! Time: 0.032482733600000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 61.571
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=4 for library.jl
+BLAS threads: 4
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.031897815000000
+  2 |          0.031869196000000
+  3 |          0.031802451000000
+  4 |          0.031815246000000
+  5 |          0.031919229000000
+  6 |          0.031667422000000
+  7 |          0.031770097000000
+  8 |          0.031802088000000
+  9 |          0.031836988000000
+ 10 |          0.031762835000000
+
+Average Tiled BLAS gemm! Time: 0.031814336700000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 62.865
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=4 for library.jl
+BLAS threads: 4
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.014763327000000
+  2 |          0.014845662000000
+  3 |          0.014852429000000
+  4 |          0.014825056000000
+  5 |          0.019073792000000
+  6 |          0.019128524000000
+  7 |          0.014692909000000
+  8 |          0.014794556000000
+  9 |          0.014833641000000
+ 10 |          0.014796649000000
+
+Average Tiled BLAS gemm! Time: 0.015660654500000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 127.709
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+==== Running benchmarks in folder: 5 threads ====
+-- Running builtin.jl in folder 5 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=5 for builtin.jl
+BLAS threads: 5
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.071669750000000
+  2 |            0.072284974000000
+  3 |            0.072335613000000
+  4 |            0.072233125000000
+  5 |            0.072466503000000
+  6 |            0.072319886000000
+  7 |            0.072272007000000
+  8 |            0.072145191000000
+  9 |            0.072207414000000
+ 10 |            0.072352352000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.072228681500000 seconds
+Average GFLOPS (Tiled Built-in): 27.690
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=5 for builtin.jl
+BLAS threads: 5
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.050172441000000
+  2 |            0.050036290000000
+  3 |            0.050110308000000
+  4 |            0.050185279000000
+  5 |            0.050030819000000
+  6 |            0.050092268000000
+  7 |            0.049947790000000
+  8 |            0.050013335000000
+  9 |            0.049965075000000
+ 10 |            0.049814609000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.050036821400000 seconds
+Average GFLOPS (Tiled Built-in): 39.971
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=5 for builtin.jl
+BLAS threads: 5
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.048233762000000
+  2 |            0.048162456000000
+  3 |            0.048407829000000
+  4 |            0.048427565000000
+  5 |            0.048418724000000
+  6 |            0.048502354000000
+  7 |            0.048286145000000
+  8 |            0.048364293000000
+  9 |            0.048385433000000
+ 10 |            0.048234532000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.048342309300000 seconds
+Average GFLOPS (Tiled Built-in): 41.372
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+-- Running forloop.jl in folder 5 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=25 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.743970763000000
+  2 | 0.743952242000000
+  3 | 0.741175279000000
+  4 | 0.741407021000000
+  5 | 0.742132121000000
+  6 | 0.741235958000000
+  7 | 0.741394532000000
+  8 | 0.741060998000000
+  9 | 0.741304344000000
+ 10 | 0.741484448000000
+
+Average Tiled For-loop Time: 0.741911770600000 seconds
+Average Tiled For-loop GFLOPS: 2.696
+Are tiled and built-in results approximately equal? true
+Number of Threads: 25
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=25 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.889464181000000
+  2 | 0.889441507000000
+  3 | 0.888688933000000
+  4 | 0.887045676000000
+  5 | 0.886762484000000
+  6 | 0.887136331000000
+  7 | 0.886584542000000
+  8 | 0.886513702000000
+  9 | 0.886648430000000
+ 10 | 0.887007683000000
+
+Average Tiled For-loop Time: 0.887529346900000 seconds
+Average Tiled For-loop GFLOPS: 2.253
+Are tiled and built-in results approximately equal? true
+Number of Threads: 25
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=25 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 1.015447320000000
+  2 | 1.013973521000000
+  3 | 1.013634429000000
+  4 | 1.012244056000000
+  5 | 1.013835809000000
+  6 | 1.011549627000000
+  7 | 1.011566479000000
+  8 | 1.011531258000000
+  9 | 1.011336684000000
+ 10 | 1.011318739000000
+
+Average Tiled For-loop Time: 1.012643792200000 seconds
+Average Tiled For-loop GFLOPS: 1.975
+Are tiled and built-in results approximately equal? true
+Number of Threads: 25
+Tile size used: 128
+
+--------------------------------------
+-- Running library.jl in folder 5 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=5 for library.jl
+BLAS threads: 5
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.032428487000000
+  2 |          0.032476046000000
+  3 |          0.032451517000000
+  4 |          0.032485569000000
+  5 |          0.032393070000000
+  6 |          0.032402425000000
+  7 |          0.032442218000000
+  8 |          0.032334991000000
+  9 |          0.032262169000000
+ 10 |          0.032296952000000
+
+Average Tiled BLAS gemm! Time: 0.032397344400000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 61.733
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=5 for library.jl
+BLAS threads: 5
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.031579574000000
+  2 |          0.031545481000000
+  3 |          0.031478489000000
+  4 |          0.031550079000000
+  5 |          0.031468126000000
+  6 |          0.031444271000000
+  7 |          0.031470612000000
+  8 |          0.031516148000000
+  9 |          0.031491150000000
+ 10 |          0.031498442000000
+
+Average Tiled BLAS gemm! Time: 0.031504237200000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 63.484
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=5 for library.jl
+BLAS threads: 5
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.035267279000000
+  2 |          0.035310327000000
+  3 |          0.035303504000000
+  4 |          0.040854319000000
+  5 |          0.040202927000000
+  6 |          0.034446183000000
+  7 |          0.034552139000000
+  8 |          0.034364850000000
+  9 |          0.039839447000000
+ 10 |          0.039888333000000
+
+Average Tiled BLAS gemm! Time: 0.037002930800000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 54.050
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+==== Running benchmarks in folder: 6 threads ====
+-- Running builtin.jl in folder 6 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=6 for builtin.jl
+BLAS threads: 6
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.072668221000000
+  2 |            0.073062026000000
+  3 |            0.072834891000000
+  4 |            0.073000646000000
+  5 |            0.072706751000000
+  6 |            0.072830130000000
+  7 |            0.072860928000000
+  8 |            0.072938862000000
+  9 |            0.072972056000000
+ 10 |            0.073078388000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.072895289900000 seconds
+Average GFLOPS (Tiled Built-in): 27.437
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=6 for builtin.jl
+BLAS threads: 6
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.049639994000000
+  2 |            0.049364901000000
+  3 |            0.049828584000000
+  4 |            0.049855573000000
+  5 |            0.049820215000000
+  6 |            0.049883558000000
+  7 |            0.049815123000000
+  8 |            0.049742883000000
+  9 |            0.049833325000000
+ 10 |            0.049844617000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.049762877300000 seconds
+Average GFLOPS (Tiled Built-in): 40.191
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=6 for builtin.jl
+BLAS threads: 6
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.048410608000000
+  2 |            0.048034986000000
+  3 |            0.048137682000000
+  4 |            0.047843973000000
+  5 |            0.047862005000000
+  6 |            0.047850967000000
+  7 |            0.047767099000000
+  8 |            0.047828229000000
+  9 |            0.047852737000000
+ 10 |            0.047993731000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.047958201700000 seconds
+Average GFLOPS (Tiled Built-in): 41.703
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+-- Running forloop.jl in folder 6 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=36 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.743240529000000
+  2 | 0.742260460000000
+  3 | 0.741147281000000
+  4 | 0.741026577000000
+  5 | 0.740830519000000
+  6 | 0.741747631000000
+  7 | 0.740854708000000
+  8 | 0.740364845000000
+  9 | 0.741132351000000
+ 10 | 0.740678112000000
+
+Average Tiled For-loop Time: 0.741328301300000 seconds
+Average Tiled For-loop GFLOPS: 2.698
+Are tiled and built-in results approximately equal? true
+Number of Threads: 36
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=36 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.887241255000000
+  2 | 0.888671386000000
+  3 | 0.888730656000000
+  4 | 0.886499181000000
+  5 | 0.886298134000000
+  6 | 0.888465872000000
+  7 | 0.886406254000000
+  8 | 0.886682217000000
+  9 | 0.886634255000000
+ 10 | 0.888115410000000
+
+Average Tiled For-loop Time: 0.887374462000000 seconds
+Average Tiled For-loop GFLOPS: 2.254
+Are tiled and built-in results approximately equal? true
+Number of Threads: 36
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=36 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 1.014781065000000
+  2 | 1.014146949000000
+  3 | 1.011448180000000
+  4 | 1.013856073000000
+  5 | 1.011526691000000
+  6 | 1.011548381000000
+  7 | 1.011685085000000
+  8 | 1.011660296000000
+  9 | 1.011703385000000
+ 10 | 1.011520903000000
+
+Average Tiled For-loop Time: 1.012387700800000 seconds
+Average Tiled For-loop GFLOPS: 1.976
+Are tiled and built-in results approximately equal? true
+Number of Threads: 36
+Tile size used: 128
+
+--------------------------------------
+-- Running library.jl in folder 6 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=6 for library.jl
+BLAS threads: 6
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.032596020000000
+  2 |          0.032641660000000
+  3 |          0.032554902000000
+  4 |          0.032532001000000
+  5 |          0.032642579000000
+  6 |          0.032553523000000
+  7 |          0.032592941000000
+  8 |          0.032543843000000
+  9 |          0.032651615000000
+ 10 |          0.032644960000000
+
+Average Tiled BLAS gemm! Time: 0.032595404400000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 61.358
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=6 for library.jl
+BLAS threads: 6
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.031549170000000
+  2 |          0.031547438000000
+  3 |          0.031464273000000
+  4 |          0.031600261000000
+  5 |          0.031419868000000
+  6 |          0.031427825000000
+  7 |          0.031396921000000
+  8 |          0.031526486000000
+  9 |          0.031540869000000
+ 10 |          0.031589600000000
+
+Average Tiled BLAS gemm! Time: 0.031506271100000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 63.479
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=6 for library.jl
+BLAS threads: 6
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.033116136000000
+  2 |          0.032998349000000
+  3 |          0.033056202000000
+  4 |          0.032803826000000
+  5 |          0.032674708000000
+  6 |          0.032896640000000
+  7 |          0.038772581000000
+  8 |          0.032833974000000
+  9 |          0.032562070000000
+ 10 |          0.038614374000000
+
+Average Tiled BLAS gemm! Time: 0.034032886000000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 58.767
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+==== Running benchmarks in folder: 7 threads ====
+-- Running builtin.jl in folder 7 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=7 for builtin.jl
+BLAS threads: 7
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.073573699000000
+  2 |            0.073301366000000
+  3 |            0.073542887000000
+  4 |            0.073568433000000
+  5 |            0.073387197000000
+  6 |            0.073636342000000
+  7 |            0.073366352000000
+  8 |            0.073486150000000
+  9 |            0.073501289000000
+ 10 |            0.073591917000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.073495563200000 seconds
+Average GFLOPS (Tiled Built-in): 27.213
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=7 for builtin.jl
+BLAS threads: 7
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.049855499000000
+  2 |            0.050246104000000
+  3 |            0.050320166000000
+  4 |            0.049995660000000
+  5 |            0.049865663000000
+  6 |            0.050384009000000
+  7 |            0.050515301000000
+  8 |            0.050281464000000
+  9 |            0.050246197000000
+ 10 |            0.050310941000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.050202100400000 seconds
+Average GFLOPS (Tiled Built-in): 39.839
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=7 for builtin.jl
+BLAS threads: 7
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled Built-in Matrix×Matrix Time (s)
+-------------------------------------------
+  1 |            0.047913787000000
+  2 |            0.047377000000000
+  3 |            0.047977458000000
+  4 |            0.047484510000000
+  5 |            0.047420309000000
+  6 |            0.047572715000000
+  7 |            0.047562615000000
+  8 |            0.041589563000000
+  9 |            0.047319813000000
+ 10 |            0.047218480000000
+
+Average Tiled Built-in Matrix×Matrix Time: 0.046943625000000 seconds
+Average GFLOPS (Tiled Built-in): 42.604
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+-- Running forloop.jl in folder 7 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=49 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.744048567000000
+  2 | 0.742733623000000
+  3 | 0.741313118000000
+  4 | 0.740989008000000
+  5 | 0.741064484000000
+  6 | 0.741294616000000
+  7 | 0.741086889000000
+  8 | 0.741304752000000
+  9 | 0.741233676000000
+ 10 | 0.741329598000000
+
+Average Tiled For-loop Time: 0.741639833100000 seconds
+Average Tiled For-loop GFLOPS: 2.697
+Are tiled and built-in results approximately equal? true
+Number of Threads: 49
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=49 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 0.887920979000000
+  2 | 0.888227658000000
+  3 | 0.888175917000000
+  4 | 0.887330256000000
+  5 | 0.885234461000000
+  6 | 0.885728960000000
+  7 | 0.887269612000000
+  8 | 0.885495297000000
+  9 | 0.887897403000000
+ 10 | 0.885303072000000
+
+Average Tiled For-loop Time: 0.886858361500000 seconds
+Average Tiled For-loop GFLOPS: 2.255
+Are tiled and built-in results approximately equal? true
+Number of Threads: 49
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=49 for forloop.jl
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled For-loop Time (s)
+-----------------------------
+  1 | 1.014918602000000
+  2 | 1.014104769000000
+  3 | 1.013468231000000
+  4 | 1.014141264000000
+  5 | 1.011413672000000
+  6 | 1.013876824000000
+  7 | 1.013569993000000
+  8 | 1.013328266000000
+  9 | 1.012964558000000
+ 10 | 1.011523722000000
+
+Average Tiled For-loop Time: 1.013330990100000 seconds
+Average Tiled For-loop GFLOPS: 1.974
+Are tiled and built-in results approximately equal? true
+Number of Threads: 49
+Tile size used: 128
+
+--------------------------------------
+-- Running library.jl in folder 7 threads --
+Input sizes:
+1000
+1000
+1000
+Tile size: 32
+Setting JULIA_NUM_THREADS=7 for library.jl
+BLAS threads: 7
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.032532594000000
+  2 |          0.032549184000000
+  3 |          0.032546009000000
+  4 |          0.032529921000000
+  5 |          0.032323679000000
+  6 |          0.032454892000000
+  7 |          0.032452289000000
+  8 |          0.032379457000000
+  9 |          0.032491939000000
+ 10 |          0.032500646000000
+
+Average Tiled BLAS gemm! Time: 0.032476061000000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 61.584
+Are tiled and built-in results approximately equal? true
+Tile size used: 32
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 64
+Setting JULIA_NUM_THREADS=7 for library.jl
+BLAS threads: 7
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.031675477000000
+  2 |          0.031712974000000
+  3 |          0.031627110000000
+  4 |          0.031693329000000
+  5 |          0.031722670000000
+  6 |          0.031673024000000
+  7 |          0.031661282000000
+  8 |          0.031750805000000
+  9 |          0.031560893000000
+ 10 |          0.031604255000000
+
+Average Tiled BLAS gemm! Time: 0.031668181900000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 63.155
+Are tiled and built-in results approximately equal? true
+Tile size used: 64
+
+Input sizes:
+1000
+1000
+1000
+Tile size: 128
+Setting JULIA_NUM_THREADS=7 for library.jl
+BLAS threads: 7
+Enter the number of rows of matrix A (m): Enter the number of columns of matrix A / rows of matrix B (k): Enter the number of columns of matrix B (n): Enter the tile size: 
+Run | Tiled BLAS gemm! Time (s)
+-------------------------------
+  1 |          0.028486968000000
+  2 |          0.028439587000000
+  3 |          0.033983280000000
+  4 |          0.034070749000000
+  5 |          0.028351879000000
+  6 |          0.028353777000000
+  7 |          0.027377964000000
+  8 |          0.027702741000000
+  9 |          0.028426650000000
+ 10 |          0.028418252000000
+
+Average Tiled BLAS gemm! Time: 0.029361184700000 seconds
+Average GFLOPS (Tiled BLAS gemm!): 68.117
+Are tiled and built-in results approximately equal? true
+Tile size used: 128
+
+--------------------------------------
+Benchmarking finished at Mon Aug  4 04:49:28 PM +03 2025
